@@ -1,0 +1,8 @@
+# Vendored monitoring stack images generated on Mon Dec 14 20:14:24 UTC 2026
+ghcr.io/korjavin/monitoring-grafana-vendor@sha256:0dcf4655bb133fe9f477dadc16c89b28d3da234b4598221ea693c391ac0d68b2
+ghcr.io/korjavin/monitoring-victoriametrics-vendor@sha256:ba4d76cc1259e3cd11333778b303a9ba3e0929c7d6331888596abb056b31e4af
+ghcr.io/korjavin/monitoring-victorialogs-vendor@sha256:66f069eca6c23ac2480e4344df62e70875834d90659d54897ab8ab46380ab673
+ghcr.io/korjavin/monitoring-vmagent-vendor@sha256:3eeb7e7607687d926a2d70379575e0e087715a61a1d779c5e808ab7ca87c69d3
+ghcr.io/korjavin/monitoring-vector-vendor@sha256:41a52c7d9af19a0f1001e6d37b68a90121c1c730df1af3029f14fdc6afe84073
+ghcr.io/korjavin/monitoring-node-exporter-vendor@sha256:7296504d4ada44b7d7ab4431e27e9f9900d8488f8d55842f4b12ae2704e16dfe
+ghcr.io/korjavin/monitoring-docker-cli-vendor@sha256:7033d6e9290fd5ef08d3844decb87257ec87670a62865d5be57f8fa10bbb3a08
